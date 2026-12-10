@@ -1,0 +1,14 @@
+=== CLASSIFICATION REPORT (test set) ===
+              precision    recall  f1-score   support
+
+           0      1.000     0.818     0.900        11
+           1      0.333     1.000     0.500         1
+
+    accuracy                          0.833        12
+   macro avg      0.667     0.909     0.700        12
+weighted avg      0.944     0.833     0.867        12
+
+
+=== CONFUSION MATRIX (test set) ===
+[[9 2]
+ [0 1]]
