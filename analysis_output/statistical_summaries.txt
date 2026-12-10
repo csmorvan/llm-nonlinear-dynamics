@@ -1,0 +1,3 @@
+We computed per-condition summaries (prompt × temperature) of fraction desirable, perplexity, stability, and spectral gap; these are saved in stats_by_prompt_temp.csv.
+We also computed a Pearson correlation matrix between desirability, perplexity, stability, spectral gap, and stationary entropy (see correlation_matrix.csv).
+At temperature T=0.5 we compared fraction-desirable across prompts; summaries are in stats_prompt_comparison_T0.5.csv.

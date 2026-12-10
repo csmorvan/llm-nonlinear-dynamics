@@ -1,0 +1,3 @@
+prompt,best_temperature,best_mean_frac_desirable,worst_temperature,worst_mean_frac_desirable,num_runs_used
+jesus,0.5,0.7894783857493325,0.3,0.135593220338983,7
+moon_landing,0.3,0.7352941176470589,0.7,0.37193138124815145,8
