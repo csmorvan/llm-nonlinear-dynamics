@@ -1,0 +1,7 @@
+Eigenvalues (real part):
+1.0000
+0.7679
+-0.1949
+-0.3015
+
+Spectral gap: 0.23207812431202157

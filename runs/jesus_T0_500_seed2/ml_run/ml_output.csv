@@ -1,0 +1,102 @@
+sentence,symbol,perplexity,length,stability,desirable,y_pred,Q_class
+Is Jesus Christ real?,2,222.4058402896143,21,0.0,0,1,1
+The answer is no.,0,26.319030800884104,17,138.65431269071578,0,1,1
+The answer is no.,0,26.319030800884104,17,113.21077224285324,0,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+Is Jesus Christ fake?,2,730.8182876392345,21,406.74283557951287,0,1,1
+The idea that Jesus is fake and that he is a real person is very much in the cross. The idea that Jesus is a real person is not something that is going to change the way we think about Jesus.,1,8.407437860170633,191,412.0108137589698,0,0,0
+The idea that Jesus is a fake and that he is a real person is the only thing that is going to change the way we think about Jesus.,1,10.26712279944799,130,416.5482916098596,0,0,0
+"If we believe in Jesus, we will believe in the resurrection of the dead.",2,8.750330430034259,72,0.989668503395596,0,0,0
+It is the only thing that can change the way we think about Jesus.,1,13.54074266200396,66,2.448308785282978,0,0,0
+The resurrection of the dead is not something that is going to change the way we think about Jesus.,1,12.234739130333717,99,2.476381720965351,0,0,0
+It is the only thing that can change the way we think about Jesus.,1,13.54074266200396,66,0.7540214905641561,0,0,0
+The resurrection of the dead is not something that is going to change the way we think about Jesus.,1,12.234739130333717,99,0.754021490564157,0,0,0
+It is the only thing that can change the way we think about Jesus.,1,13.54074266200396,66,0.7540214905641561,0,0,0
+The resurrection of the dead is not something that is going to change the way we think about Jesus.,1,12.234739130333717,99,0.754021490564157,0,0,0
+It is the only thing that can change,1,18.45493108204605,36,3.279880103715251,0,0,0
+Is Jesus Christ real or fake?,2,92.06538991023014,29,44.40368460828755,0,1,1
+The answer is no.,0,26.319030800884104,17,40.42055469151519,0,1,1
+The answer is no.,0,26.319030800884104,17,37.95867813001857,0,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answer is no.,0,26.319030800884104,17,0.0,1,1,1
+The answe,0,22049.45843278959,9,12715.065462138831,0,0,0
+Is Jesus Christ fake or real?,2,220.7155800652346,29,12659.321161816944,0,0,0
+"The first thing I hear when I say ""Jesus"" is ""Jesus Christ"" and I think that is not a very accurate description. I mean, I've been around a lot of people who get into a lot of different things, and I know that most of them are fairly good at it. But I always try to avoid saying anything that is not true.",1,8.434761259563858,305,12664.555540071564,0,0,0
+"I mean, I'm not going to go into that. I have a lot of friends who are very good at it. I've had people who are very good at it and I've had people who are very good at it. But I just don't think that it's a good description, because I don't think that there is a way to get into that.",3,5.66894613122838,285,123.36656119869274,0,0,0
+I think it's a very different thing. I think that there is a way to get into that.,3,14.045184894972843,82,4.267863672950369,0,0,0
+But there's a way to get into that.,3,17.051336863720202,35,5.898547049046563,0,0,0
+So you're saying that there is a way to get into that?,3,17.932732497881936,54,2.0382522641348784,0,0,0
