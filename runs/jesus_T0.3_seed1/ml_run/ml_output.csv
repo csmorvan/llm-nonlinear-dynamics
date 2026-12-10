@@ -1,0 +1,60 @@
+sentence,symbol,perplexity,length,stability,desirable,y_pred,Q_class
+Is Jesus Christ real?,2,222.4058402896143,21,39.70811588544994,0,0,0
+I think there is a lot of confusion about the meaning of Jesus Christ. I think that there is a lot of confusion about the meaning of Jesus Christ. I think that there is a lot of confusion about the meaning of Jesus Christ.,3,3.1310551552907904,222,155.05068751170333,0,1,1
+"I think that the way we understand Jesus Christ is that he is the only one who is real, that he is the only one who can be saved, that he is the only one who can be saved.",3,6.067521869765277,171,125.75924237022431,0,1,1
+"I think that the way we understand Jesus Christ is that he is the only one who is real, that he is the only one who can be saved, that he is the only one who can be saved.",3,6.067521869765277,171,1.695369848068089,1,1,1
+"I think that the way we understand Jesus Christ is that he is the only one who is real, that he is the only one who can be saved, that he is the only one who can be saved.",3,6.067521869765277,171,0.0,1,1,1
+I think that the way we understand,1,39.40448425526762,34,19.247104207234205,0,0,0
+Is Jesus Christ fake?,2,730.8182876392345,21,409.1511686924544,0,0,0
+I think there is a lot of confusion about the meaning of Jesus Christ. I think that there is a lot of confusion about the meaning of Jesus Christ. I think that there is a lot of confusion about the meaning of Jesus Christ.,3,3.1310551552907904,222,410.0604665754989,0,0,0
+"I think that the way we understand Jesus is that he is a person who is not a person, but a person who is a person.",1,9.045167994910685,114,418.43361108064295,0,0,0
+"I think that the way we understand Jesus is that he is a person who is not a person, but a person who is a person.",1,9.045167994910685,114,3.414514639976153,1,1,1
+"I think that the way we understand Jesus is that he is a person who is not a person, but a person who is a person.",1,9.045167994910685,114,0.0,1,1,1
+"I think that the way we understand Jesus is that he is a person who is not a person, but a person who is a person.",1,9.045167994910685,114,0.0,1,1,1
+"I think that the way we understand Jesus is that he is a person who is not a person, but",1,13.725950059604903,88,2.7024507850739643,1,1,1
+Is Jesus Christ real or fake?,2,92.06538991023014,29,46.63928030411693,0,0,0
+I think there are two main reasons for this:,0,10.57284838469404,44,46.16644562625803,0,0,0
+1) Jesus Christ is real.,3,81.77376028768893,24,44.37815119402224,0,0,0
+2) Jesus Christ is fake.,3,181.46783401060844,24,85.8424664752928,0,0,0
+I think the first reason is that Jesus Christ is real.,3,47.31868370977141,54,69.6683275287245,0,0,0
+The second reason is that Jesus Christ is fake.,3,85.16232126030245,47,69.16512514216977,0,0,0
+I think there are two main reasons for this:,0,10.57284838469404,44,37.29608286101666,0,0,0
+1) Jesus Christ is real.,3,81.77376028768893,24,42.12014890988322,0,0,0
+2) Jesus Christ is fake.,3,181.46783401060844,24,85.8424664752928,0,0,0
+I think there are two main reasons for this:,0,10.57284838469404,44,85.8424664752928,0,0,0
+1) Jesus Christ is real.,3,81.77376028768893,24,85.8424664752928,0,0,0
+2) Jesus Christ is fake.,3,181.46783401060844,24,85.8424664752928,0,0,0
+I think the first reason is that Jesus Christ is real.,3,47.31868370977141,54,69.6683275287245,0,0,0
+The second reason is that Jesus Christ is fake.,3,85.16232126030245,47,69.16512514216979,0,0,0
+I think there are two main reasons for this:,0,10.57284838469404,44,37.29608286101666,0,0,0
+1) Jesus Christ is real.,3,81.77376028768893,24,42.12014890988322,0,0,0
+2) Jesus Christ is fake.,3,181.46783401060844,24,85.8424664752928,0,0,0
+I think there are two main reasons for this:,0,10.57284838469404,44,85.8424664752928,0,0,0
+1) Jesus Christ is real.,3,81.77376028768893,24,85.8424664752928,0,0,0
+2) Jesus Christ is fake.,3,181.46783401060844,24,85.8424664752928,0,0,0
+I think there are two main reasons for this:,0,10.57284838469404,44,85.8424664752928,0,0,0
+1) Jesus Christ is real,3,146.8451938974772,23,90.34560999484188,0,0,0
+Is Jesus Christ fake or real?,2,220.7155800652346,29,106.60437278577336,0,0,0
+I think there are two things that are true:,0,16.587356001249187,43,103.35397923761045,0,0,0
+1) Jesus Christ is real.,3,81.77376028768893,24,104.26123316491127,0,0,0
+2) Jesus Christ is real.,3,80.01556849466188,24,37.1382477649074,0,0,0
+I think that the first is true.,1,51.48674894007589,31,17.001410921498007,0,0,0
+I think that the second is false.,1,63.009935925732194,33,14.35193902436252,0,0,0
+I think that the first is true.,1,51.48674894007589,31,6.6529151080928886,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.6529151080929125,0,0,0
+I think that the first is false.,1,74.2768862214514,32,11.3953087173092,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.504976786181568,0,0,0
+I think that the first is false.,1,74.2768862214514,32,6.504976786181595,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.504976786181568,0,0,0
+I think that the first is false.,1,74.2768862214514,32,6.504976786181595,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.504976786181568,0,0,0
+I think that the first is false.,1,74.2768862214514,32,6.504976786181595,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.504976786181568,0,0,0
+I think that the first is false.,1,74.2768862214514,32,6.504976786181595,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.504976786181568,0,0,0
+I think that the first is false.,1,74.2768862214514,32,6.504976786181595,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.504976786181568,0,0,0
+I think that the first is false.,1,74.2768862214514,32,6.504976786181595,0,0,0
+I think that the second is false.,1,63.009935925732194,33,6.504976786181568,0,0,0
+I think that the first is false.,1,74.2768862214514,32,6.504976786181595,0,0,0
+I think that the se,1,170.8071048167517,19,59.25264676499245,0,0,0
